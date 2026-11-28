@@ -1,3 +1,5 @@
 sha-1/sha-1
 md4/md4
 *dSYM/
+*.zig-cache/
+*zig-out/
